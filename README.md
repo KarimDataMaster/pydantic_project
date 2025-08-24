@@ -163,5 +163,26 @@ $env:PATH += ";<найденный_путь>"
 ---
 
 ## Для чего нужен poetry.lock?
+---
+
+## Использование виртуального окружения Poetry в Jupyter Notebook
+
+Чтобы использовать зависимости из pyproject.toml и окружение Poetry в Jupyter Notebook:
+
+1. Активируйте окружение Poetry:
+	```powershell
+	poetry env activate
+	```
+2. Установите пакет ipykernel:
+	```powershell
+	poetry add ipykernel
+	```
+3. Зарегистрируйте ядро окружения для Jupyter:
+	```powershell
+	poetry run python -m ipykernel install --user --name=pydantic_project --display-name="Python (pydantic_project)"
+	```
+4. В Jupyter Notebook выберите ядро "Python (pydantic_project)" через меню Kernel → Change kernel.
+
+Теперь ноутбук будет использовать все зависимости и настройки вашего Poetry-окружения.
 
 Файл `poetry.lock` фиксирует точные версии всех зависимостей, установленных в проекте. Это обеспечивает воспроизводимость окружения: все участники проекта получат одинаковые версии библиотек, что снижает риск ошибок и конфликтов. Файл создаётся и обновляется автоматически при установке или обновлении зависимостей через Poetry.
