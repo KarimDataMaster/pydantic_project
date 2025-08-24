@@ -1,0 +1,15 @@
+# pyproject.toml
+# Минимальная конфигурация для проекта на Python
+[tool.poetry]
+name = "pydantic_project"
+version = "0.1.0"
+description = "Учебный проект для изучения Pydantic"
+authors = ["KarimDataMaster <your@email.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pydantic = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
