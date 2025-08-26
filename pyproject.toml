@@ -8,7 +8,7 @@ authors = ["KarimDataMaster <your@email.com>"]
 
 [tool.poetry.dependencies]
 python = "^3.10"
-pydantic = "*"
+pydantic = {extras = ["all"], version = "^2.11.7"}
 ipykernel = "^6.30.1"
 
 [build-system]
